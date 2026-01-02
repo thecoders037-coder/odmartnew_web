@@ -1,0 +1,250 @@
+/* src/components/Hero/Hero.module.css */
+.heroSection {
+  padding: 30px 0;
+  background-color: #f8fafc;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 250px 1fr 280px; /* Sidebar | Slider | Promos */
+  gap: 20px;
+  height: 450px; /* Fixed height for consistency */
+}
+
+/* --- 1. Sidebar --- */
+.sidebar {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  height: 100%;
+}
+
+.categoryList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.categoryList li {
+  border-bottom: 1px solid #f1f5f9;
+  flex: 1; /* Distribute space evenly */
+  display: flex;
+}
+
+.categoryList li:last-child {
+  border-bottom: none;
+}
+
+/* THE FIX: Style the Link (Anchor tag) */
+.catLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 15px;
+  text-decoration: none; /* Remove underline */
+  color: #64748b; /* Text color */
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.catLink:hover {
+  background-color: #f8fafc;
+  color: var(--primary);
+  padding-left: 20px; /* Slight slide effect */
+}
+
+.catIcon {
+  margin-right: 10px;
+  width: 20px;
+  text-align: center;
+}
+
+.catName {
+  flex: 1;
+  font-weight: 500;
+}
+
+.arrow {
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+/* --- 2. Slider --- */
+.sliderWrapper {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #e2e8f0;
+}
+
+.sliderTrack {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+}
+
+.slideContent {
+  flex: 1;
+  z-index: 2;
+  max-width: 60%;
+}
+
+.slideContent h4 {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 10px;
+}
+
+.slideContent h1 {
+  font-size: 42px;
+  color: #1e293b;
+  margin-bottom: 15px;
+  line-height: 1.1;
+}
+
+.slideContent p {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+.shopBtn {
+  background: #1e293b;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.shopBtn:hover {
+  background: var(--primary);
+}
+
+.slideImg {
+  position: absolute;
+  right: 20px;
+  bottom: 0;
+  height: 90%;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+.dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.activeDot {
+  background: #1e293b;
+  transform: scale(1.2);
+}
+
+/* --- 3. Right Banners --- */
+.rightBanners {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+.miniBanner {
+  flex: 1;
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.miniText {
+  z-index: 2;
+  position: relative;
+}
+
+.miniText h4 {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.miniText p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.miniLink {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e293b;
+  text-decoration: none;
+}
+.miniLink:hover { text-decoration: underline; }
+
+.miniBanner img {
+  position: absolute;
+  right: -10px;
+  bottom: -10px;
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: 220px 1fr; /* Hide right banners */
+    height: auto;
+  }
+  .rightBanners { display: none; }
+  .sliderWrapper { height: 400px; }
+  .sidebar { height: 400px; }
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr; /* Stack everything */
+    gap: 20px;
+  }
+  .sidebar { display: none; /* Hide sidebar on mobile */ }
+  .sliderWrapper { height: 350px; }
+  .slideContent h1 { font-size: 28px; }
+  .slideImg { height: 200px; }
+}

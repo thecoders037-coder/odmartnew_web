@@ -1,0 +1,86 @@
+/* src/components/Newsletter/Newsletter.module.css */
+.section {
+  padding: 60px 0;
+  background-color: #f3f4f6; /* Light grey background */
+  background-image: url('https://placehold.co/1200x300/e5e7eb/ffffff?text='); /* Optional texture */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.content {
+  background: #fff;
+  padding: 40px;
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+
+.text h2 {
+  font-size: 26px;
+  color: var(--secondary);
+  margin-bottom: 5px;
+}
+
+.highlight {
+  color: var(--warning); /* Gold color */
+  font-weight: 700;
+}
+
+.text p {
+  color: #64748b;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  max-width: 500px;
+}
+
+.form input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 1px solid #ddd;
+  border-radius: 50px; /* Pill shape */
+  outline: none;
+}
+
+.form button {
+  background: var(--warning);
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #d97706;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  
+  .form {
+    width: 100%;
+    flex-direction: column;
+  }
+  
+  .form input, .form button {
+    width: 100%;
+    border-radius: var(--radius);
+  }
+}

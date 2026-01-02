@@ -1,0 +1,201 @@
+/* src/components/FlashSale/FlashSale.module.css */
+.section {
+  padding: 50px 0;
+  background-color: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* --- Header Layout --- */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+/* Timer Styling */
+.timerWrapper {
+  display: flex;
+  gap: 10px;
+}
+
+.timerBox {
+  background: var(--warning); /* Gold/Amber for urgency */
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: var(--radius);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-width: 60px;
+}
+
+.timeVal {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.timeLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.viewAll {
+  font-weight: 600;
+  color: var(--secondary);
+  font-size: 14px;
+}
+
+/* --- Product Grid --- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+  background: #fff;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: transparent;
+}
+
+/* Badges */
+.discountBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--danger);
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.statusBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--info);
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Image */
+.imageContainer img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.card:hover .imageContainer img {
+  transform: scale(1.05);
+}
+
+/* Details */
+.details {
+  padding: 15px;
+}
+
+.productName {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--secondary);
+}
+
+.rating {
+  color: var(--warning);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.reviews {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.oldPrice {
+  color: #94a3b8;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.addBtn {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.addBtn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

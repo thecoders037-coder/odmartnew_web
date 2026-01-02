@@ -1,0 +1,177 @@
+/* src/components/Header/Header.module.css */
+.headerContainer {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- Top Bar --- */
+.topBar {
+  background: #f8f9fa;
+  padding: 8px 0;
+  font-size: 12px;
+  color: #666;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.topLinks span, .topSettings span {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.topLinks span:hover {
+  color: var(--primary);
+}
+
+/* --- Main Header --- */
+.mainHeader {
+  padding: 20px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.searchBar {
+  display: flex;
+  flex: 1;
+  max-width: 600px;
+  margin: 0 40px;
+  border: 2px solid #eee;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.catSelect {
+  border: none;
+  background: #f8f9fa;
+  padding: 0 15px;
+  border-right: 1px solid #eee;
+  outline: none;
+  font-size: 14px;
+  color: #555;
+}
+
+.searchBar input {
+  flex: 1;
+  border: none;
+  padding: 12px 15px;
+  outline: none;
+}
+
+.searchBtn {
+  background: var(--secondary);
+  color: #fff;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.searchBtn:hover {
+  background: var(--primary);
+}
+
+/* --- Actions --- */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.actionItem {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.userProfile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+/* --- Navigation Bar --- */
+.navBar {
+  border-top: 1px solid #eee;
+}
+
+.categoryBtn {
+  background: var(--primary);
+  color: #fff;
+  padding: 15px 25px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 250px;
+  cursor: pointer;
+  border-radius: var(--radius) var(--radius) 0 0; /* Rounded top only */
+}
+
+.navLinks {
+  display: flex;
+  gap: 30px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.navLinks a:hover {
+  color: var(--primary);
+}
+
+.hotline {
+  font-weight: 600;
+  color: var(--secondary);
+}

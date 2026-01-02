@@ -1,0 +1,138 @@
+/* src/components/ProductTabs/ProductTabs.module.css */
+.tabsSection {
+  margin-top: 50px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* Header */
+.tabHeader {
+  display: flex;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.tabHeader button {
+  padding: 15px 30px;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: 0.3s;
+  border-right: 1px solid #e2e8f0;
+}
+
+.tabHeader button:hover {
+  background: #fff;
+  color: var(--primary);
+}
+
+.tabHeader button.active {
+  background: #fff;
+  color: var(--primary);
+  border-top: 3px solid var(--primary);
+  margin-top: -1px; /* Align border */
+}
+
+/* Content */
+.tabContent {
+  padding: 30px;
+}
+
+.contentBox h3 {
+  font-size: 20px;
+  color: var(--secondary);
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+.contentBox h3:first-child { margin-top: 0; }
+
+.contentBox p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* Feature List */
+.featureList {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 20px;
+  color: #64748b;
+}
+.featureList li { margin-bottom: 8px; }
+
+/* Specs Table */
+.specsTable {
+  width: 100%;
+  border-collapse: collapse;
+  max-width: 600px;
+}
+.specsTable th, .specsTable td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+.specsTable th { color: var(--secondary); width: 150px; }
+.specsTable td { color: #64748b; }
+
+/* Reviews */
+.reviewItem {
+  display: flex;
+  gap: 15px;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.userIcon {
+  width: 50px;
+  height: 50px;
+  background: #e2e8f0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.reviewText { flex: 1; }
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+.reviewHeader strong { color: var(--secondary); }
+.stars { color: var(--warning); }
+.reviewText small { color: #94a3b8; font-size: 12px; }
+
+.writeReview {
+  margin-top: 30px;
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: var(--radius);
+}
+.writeReview h4 { margin-bottom: 15px; }
+.writeReview textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+  font-family: inherit;
+}
+.writeReview button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+}

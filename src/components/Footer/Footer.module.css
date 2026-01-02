@@ -1,0 +1,139 @@
+/* src/components/Footer/Footer.module.css */
+.footer {
+  background-color: var(--dark-bg); /* Navy Blue */
+  color: #94a3b8; /* Light slate text */
+  padding-top: 60px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr; /* 5 Columns */
+  gap: 30px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Headings */
+.col h3 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Links */
+.col ul li {
+  margin-bottom: 12px;
+}
+
+.col ul li a {
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.col ul li a:hover {
+  color: var(--primary); /* Green hover */
+  padding-left: 5px;
+}
+
+/* Brand Column */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.logoIcon {
+  width: 35px;
+  height: 35px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+}
+
+.socials span {
+  width: 35px;
+  height: 35px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #fff;
+  font-size: 12px;
+}
+
+.socials span:hover {
+  background: var(--primary);
+}
+
+/* Contact Column */
+.contactInfo li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+}
+
+/* Bottom Bar */
+.bottomBar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.payments {
+  display: flex;
+  gap: 10px;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr; /* 1 column on mobile */
+    text-align: center;
+  }
+  .contactInfo li {
+    justify-content: center;
+  }
+  .logo, .socials {
+    justify-content: center;
+  }
+  .bottomBar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,56 @@
+/* src/app/stores/stores.module.css */
+.pageBanner {
+  background-color: #f1f5f9;
+  padding: 50px 0;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.pageBanner h1 { font-size: 32px; color: var(--secondary); margin-bottom: 5px; }
+.breadcrumb { font-size: 14px; color: #64748b; }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px 80px 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+
+.imageBox img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info { padding: 20px; }
+.info h3 { margin-bottom: 10px; color: var(--secondary); }
+.location, .phone { color: #64748b; margin-bottom: 8px; font-size: 14px; }
+
+.visitBtn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.visitBtn:hover { background: var(--primary); color: #fff; }

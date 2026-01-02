@@ -1,0 +1,212 @@
+/* src/app/checkout/checkout.module.css */
+
+.pageBanner {
+  background-color: #f1f5f9;
+  padding: 50px 0;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.pageBanner h1 {
+  font-size: 32px;
+  color: var(--secondary);
+  margin-bottom: 5px;
+}
+
+.breadcrumb { font-size: 14px; color: #64748b; }
+.breadcrumb a { color: #64748b; }
+.breadcrumb a:hover { color: var(--primary); }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px 80px 15px;
+}
+
+/* Layout */
+.checkoutGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr; /* Left is wider */
+  gap: 40px;
+}
+
+/* Billing Form */
+.billingSection h3 {
+  font-size: 24px;
+  color: var(--secondary);
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.inputGroup {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.inputGroup label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: 8px;
+}
+
+.red { color: #ef4444; }
+
+.inputGroup input,
+.inputGroup select,
+.inputGroup textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+}
+
+.inputGroup input:focus, .inputGroup textarea:focus {
+  border-color: var(--primary);
+}
+
+.inputGroup textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* Order Summary Box */
+.orderBox {
+  background: #f8fafc;
+  padding: 35px;
+  border: 2px solid var(--primary); /* Green border highlights this area */
+  border-radius: var(--radius);
+}
+
+.orderBox h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: var(--secondary);
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.productList {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.productRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.productRow strong {
+  color: var(--secondary);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: var(--secondary);
+}
+
+.totalRow {
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 15px 0;
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.totalAmount {
+  color: var(--primary);
+}
+
+/* Payment Methods */
+.paymentMethods {
+  margin-bottom: 20px;
+}
+
+.paymentOption {
+  margin-bottom: 15px;
+}
+
+.paymentOption input {
+  margin-right: 10px;
+}
+
+.paymentOption label {
+  font-weight: 600;
+  color: var(--secondary);
+  cursor: pointer;
+}
+
+.payDesc {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 5px;
+  margin-left: 25px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.privacyText {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.privacyText a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.placeOrderBtn {
+  width: 100%;
+  padding: 15px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.placeOrderBtn:hover {
+  background: var(--primary-hover);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .checkoutGrid {
+    grid-template-columns: 1fr;
+  }
+  .orderBox {
+    margin-top: 20px;
+  }
+}
